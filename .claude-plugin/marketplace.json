@@ -1,0 +1,52 @@
+{
+  "name": "sf-skills-marketplace",
+  "owner": "jf4nathan",
+  "metadata": {
+    "description": "Salesforce and GTM systems skills for Claude Code — custom objects, Apex, flows, deployments, and testing",
+    "homepage": "https://github.com/jf4nathan/sf-skills-marketplace"
+  },
+  "plugins": [
+    {
+      "name": "apex-dev",
+      "version": "1.0.0",
+      "description": "Apex class generation, test generation, and trigger refactoring for Salesforce developers",
+      "source": "github:jf4nathan/sf-skills-marketplace/plugins/apex-dev"
+    },
+    {
+      "name": "sfdc-metadata",
+      "version": "1.0.0",
+      "description": "Salesforce metadata development: custom objects, layouts, reports, flows, LWC, and data retrieval",
+      "source": "github:jf4nathan/sf-skills-marketplace/plugins/sfdc-metadata"
+    },
+    {
+      "name": "sfdc-testing",
+      "version": "1.0.0",
+      "description": "Salesforce QA and browser testing: UAT scenarios, automated QA checks, and browser-based UI verification",
+      "source": "github:jf4nathan/sf-skills-marketplace/plugins/sfdc-testing"
+    },
+    {
+      "name": "sfdc-deploy",
+      "version": "1.0.0",
+      "description": "Salesforce deployment workflows: environment promotion, git hygiene, worktrees, and pipeline bypass",
+      "source": "github:jf4nathan/sf-skills-marketplace/plugins/sfdc-deploy"
+    },
+    {
+      "name": "plan-and-build",
+      "version": "1.0.0",
+      "description": "End-to-end Salesforce feature development: plan from a story or description, implement, test, and deploy",
+      "source": "github:jf4nathan/sf-skills-marketplace/plugins/plan-and-build"
+    },
+    {
+      "name": "search-sessions",
+      "version": "1.0.0",
+      "description": "Search and retrieve content from past Claude Code sessions using full-text search across session JSONL files",
+      "source": "github:jf4nathan/sf-skills-marketplace/plugins/search-sessions"
+    },
+    {
+      "name": "utilities",
+      "version": "1.0.0",
+      "description": "General-purpose development utilities: Slack blocks, Google Sheets export, temp file management, session reflection, and sub-project scaffolding",
+      "source": "github:jf4nathan/sf-skills-marketplace/plugins/utilities"
+    }
+  ]
+}

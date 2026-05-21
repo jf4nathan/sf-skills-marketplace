@@ -1,0 +1,13 @@
+{
+  "name": "plan-and-build",
+  "description": "End-to-end Salesforce feature development: plan from a story or description, implement, test, and deploy",
+  "version": "1.0.0",
+  "author": {
+    "name": "Jonathan Tang",
+    "email": "jonathan.y.tang@gmail.com"
+  },
+  "keywords": ["salesforce", "planning", "development", "sfdc", "feature"],
+  "skills": [
+    "./skills/plan-and-build"
+  ]
+}

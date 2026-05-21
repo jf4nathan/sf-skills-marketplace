@@ -1,0 +1,17 @@
+{
+  "name": "utilities",
+  "description": "General-purpose development utilities: Slack blocks, Google Sheets export, temp file management, session reflection, and sub-project scaffolding",
+  "version": "1.0.0",
+  "author": {
+    "name": "Jonathan Tang",
+    "email": "jonathan.y.tang@gmail.com"
+  },
+  "keywords": ["slack", "google-sheets", "utilities", "reflection", "project-management"],
+  "skills": [
+    "./skills/build-slack-block",
+    "./skills/upload-to-gsheet",
+    "./skills/organize-temp",
+    "./skills/reflection",
+    "./skills/sub-projects"
+  ]
+}

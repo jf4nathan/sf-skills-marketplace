@@ -1,0 +1,17 @@
+{
+  "name": "sfdc-deploy",
+  "description": "Salesforce deployment workflows: environment promotion, git hygiene, worktrees, and pipeline bypass",
+  "version": "1.0.0",
+  "author": {
+    "name": "Jonathan Tang",
+    "email": "jonathan.y.tang@gmail.com"
+  },
+  "keywords": ["salesforce", "deployment", "git", "worktree", "sfdc", "devops"],
+  "skills": [
+    "./skills/push-through-env",
+    "./skills/bypass-pipeline",
+    "./skills/commit-and-push",
+    "./skills/propagate-prod-changes",
+    "./skills/worktree"
+  ]
+}

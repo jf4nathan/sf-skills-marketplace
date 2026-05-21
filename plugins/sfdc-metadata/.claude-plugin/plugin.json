@@ -1,0 +1,19 @@
+{
+  "name": "sfdc-metadata",
+  "description": "Salesforce metadata development: custom objects, layouts, reports, flows, LWC, and data retrieval",
+  "version": "1.0.0",
+  "author": {
+    "name": "Jonathan Tang",
+    "email": "jonathan.y.tang@gmail.com"
+  },
+  "keywords": ["salesforce", "metadata", "lwc", "flow", "report", "sfdc", "admin"],
+  "skills": [
+    "./skills/object-development",
+    "./skills/layout-development",
+    "./skills/report-development",
+    "./skills/build-flow",
+    "./skills/lwc-design-attributes",
+    "./skills/sfdc-retrieve",
+    "./skills/build-analytics-lwc"
+  ]
+}

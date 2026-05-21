@@ -1,0 +1,15 @@
+{
+  "name": "sfdc-testing",
+  "description": "Salesforce QA and browser testing: UAT scenarios, automated QA checks, and browser-based UI verification",
+  "version": "1.0.0",
+  "author": {
+    "name": "Jonathan Tang",
+    "email": "jonathan.y.tang@gmail.com"
+  },
+  "keywords": ["salesforce", "testing", "uat", "qa", "browser", "sfdc"],
+  "skills": [
+    "./skills/build-sfdc-uat",
+    "./skills/run-sfdc-qa",
+    "./skills/sfdc-browser-test"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "apex-dev",
+  "description": "Apex class generation, test generation, and trigger refactoring for Salesforce developers",
+  "version": "1.0.0",
+  "author": {
+    "name": "Jonathan Tang",
+    "email": "jonathan.y.tang@gmail.com"
+  },
+  "keywords": ["salesforce", "apex", "testing", "trigger", "sfdc"],
+  "skills": [
+    "./skills/generating-apex",
+    "./skills/generating-apex-test",
+    "./skills/generating-apex-test/references/assertion-patterns",
+    "./skills/generating-apex-test/references/async-testing",
+    "./skills/generating-apex-test/references/mocking-patterns",
+    "./skills/generating-apex-test/references/test-data-factory",
+    "./skills/trigger-refactor-pipeline",
+    "./skills/trigger-refactor-pipeline/references/handler_patterns"
+  ]
+}
