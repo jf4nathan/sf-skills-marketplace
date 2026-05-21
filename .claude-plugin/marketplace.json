@@ -1,6 +1,8 @@
 {
   "name": "sf-skills-marketplace",
-  "owner": "jf4nathan",
+  "owner": {
+    "name": "jf4nathan"
+  },
   "metadata": {
     "description": "Salesforce and GTM systems skills for Claude Code — custom objects, Apex, flows, deployments, and testing",
     "homepage": "https://github.com/jf4nathan/sf-skills-marketplace"
