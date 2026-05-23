@@ -7,6 +7,8 @@ description: Generate Salesforce UAT test scenario CSV files. Use when the user 
 
 Generate a ready-to-execute UAT test scenarios CSV for Salesforce changes. Output follows a strict format so testers can work through it row by row.
 
+> **Reference:** See [reference.csv](reference.csv) for a generic example covering common test patterns (happy path, edge case, regression, UI, error handling, bulk).
+
 ## Prerequisites
 
 - Salesforce CLI (`sf`) installed and authenticated to your org

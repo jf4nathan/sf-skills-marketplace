@@ -1,0 +1,41 @@
+Test Number,Test Description,Test Steps,Expected Outcome,Status
+1,"Update picklist value triggers dependent field update","1. Navigate to test Account: {QA_SANDBOX_URL}/lightning/r/Account/{RECORD_ID}/view
+2. Confirm Status is ""Active"" and Category is blank
+3. Change Status to ""Prospect""
+4. Save the record
+5. Verify the Category field","Category updates to ""Sales Pipeline"" after save",
+2,"Update picklist to second mapped value updates dependent field","1. Navigate to test Account: {QA_SANDBOX_URL}/lightning/r/Account/{RECORD_ID}/view
+2. Confirm Status is ""Active"" and Category is blank
+3. Change Status to ""Customer""
+4. Save the record
+5. Verify the Category field","Category updates to ""Active Customer"" after save",
+3,"Update picklist to third mapped value updates dependent field","1. Navigate to test Account: {QA_SANDBOX_URL}/lightning/r/Account/{RECORD_ID}/view
+2. Confirm Status is ""Active"" and Category is blank
+3. Change Status to ""Partner""
+4. Save the record
+5. Verify the Category field","Category updates to ""Partner"" after save",
+4,"Record with unmapped picklist value triggers admin notification","1. Open any test Account (e.g. {QA_SANDBOX_URL}/lightning/r/Account/{RECORD_ID}/view)
+2. Change Status to a value not in the mapping table (e.g. ""Other"")
+3. Save the record
+4. Check email for admin notification","Email sent to admin with subject ""Missing Category Mapping"" containing Account name and Status value",
+5,"Record with blank picklist does not trigger automation","1. Open any test Account (e.g. {QA_SANDBOX_URL}/lightning/r/Account/{RECORD_ID}/view)
+2. Clear the Status field (set to blank)
+3. Save the record","Category field remains unchanged. No email notification is sent.",
+6,"Existing Lead automation still works (regression)","1. Create or edit a Lead
+2. Trigger the Lead assignment flow with a standard source value
+3. Verify the Lead Owner is updated","Lead Owner is assigned based on the existing assignment rules. New Account automation does not interfere.",
+7,"Page layout displays new fields","1. Open a test Account (e.g. {QA_SANDBOX_URL}/lightning/r/Account/{RECORD_ID}/view)
+2. Look for ""Category"" field (auto-populated)
+3. Look for ""Category Override"" field (editable picklist)","Both fields are visible on the Account record page. ""Category"" is read-only/auto-populated. ""Category Override"" is an editable picklist.",
+8,"Unmapped value defaults dependent field to fallback value","1. Open a test Account (or create one)
+2. Set Status to an unmapped value (e.g. ""Inactive"")
+3. Save the record
+4. Refresh and verify Category","Account saves successfully. Category is set to ""Uncategorized"". Missing mapping notification path runs without blocking save.",
+9,"Override picklist displays correct values","1. Open any test Account
+2. Edit ""Category Override""
+3. Open the picklist options
+4. Verify the value labels","Picklist contains expected values including ""Uncategorized"". Selecting ""Uncategorized"" saves successfully.",
+10,"Bulk update processes records without governor limit errors","1. Ensure at least 200 records match batch criteria in QA
+2. Execute the batch via Developer Console or Anonymous Apex
+3. Monitor batch job in Setup > Apex Jobs
+4. Verify processed records","All matching records processed. Category field updated correctly. No governor limit errors in Apex Jobs.",
